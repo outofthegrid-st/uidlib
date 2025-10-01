@@ -1,0 +1,7 @@
+{
+  "name": "uidlib",
+  "version": "0.0.1",
+  "main": "index.js",
+  "repository": "https://github.com/outofthegrid-st/uidlib.git",
+  "license": "AGPL-3.0-only"
+}
